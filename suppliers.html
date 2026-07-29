@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Suppliers | Warehouse Manager</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="sidebar-brand">
+      <div class="mark">W</div>
+      <div>
+        <div class="name">Warehouse Mgr</div>
+        <div class="sub">Amazon Fulfilment Suite</div>
+      </div>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section-label">Overview</div>
+        <a href="dashboard.html" class="nav-link"><i class="bi bi-grid-1x2"></i><span>Dashboard</span></a>
+      <div class="nav-section-label">Inventory</div>
+        <a href="products.html" class="nav-link"><i class="bi bi-box-seam"></i><span>Products</span></a>
+        <a href="categories.html" class="nav-link"><i class="bi bi-tags"></i><span>Categories</span></a>
+        <a href="suppliers.html" class="nav-link"><i class="bi bi-truck"></i><span>Suppliers</span></a>
+      <div class="nav-section-label">Operations</div>
+        <a href="stock-in.html" class="nav-link"><i class="bi bi-box-arrow-in-down"></i><span>Stock In</span></a>
+        <a href="stock-out.html" class="nav-link"><i class="bi bi-box-arrow-up"></i><span>Stock Out</span></a>
+        <a href="orders.html" class="nav-link"><i class="bi bi-receipt"></i><span>Orders</span></a>
+      <div class="nav-section-label">Reports</div>
+        <a href="reports-profit-loss.html" class="nav-link"><i class="bi bi-graph-up-arrow"></i><span>Profit &amp; Loss</span></a>
+        <a href="reports-wastage.html" class="nav-link"><i class="bi bi-recycle"></i><span>Wastage Report</span></a>
+      <div class="nav-section-label">Account</div>
+        <a href="profile.html" class="nav-link"><i class="bi bi-person-circle"></i><span>User Profile</span></a>
+        <a href="settings.html" class="nav-link"><i class="bi bi-gear"></i><span>Settings</span></a>
+    </nav>
+    <div class="sidebar-foot">
+      <i class="bi bi-shield-check"></i> v1.0 &middot; Frontend Demo
+    </div>
+  </aside>
+  <div class="sidebar-backdrop"></div>
+  <div class="main-col">
+  <header class="topbar">
+    <button class="icon-btn sidebar-toggle" type="button" aria-label="Open menu"><i class="bi bi-list"></i></button>
+    <div class="search-box">
+      <i class="bi bi-search"></i>
+      <input type="text" class="form-control" placeholder="Search products, orders, suppliers...">
+    </div>
+    <div class="ms-auto d-flex align-items-center gap-2">
+      <button class="icon-btn" type="button" aria-label="Notifications"><i class="bi bi-bell"></i><span class="dot"></span></button>
+      <button class="icon-btn" type="button" aria-label="Help"><i class="bi bi-question-circle"></i></button>
+      <a href="profile.html" class="user-chip">
+        <div class="avatar">AK</div>
+        <div class="d-none d-sm-block">
+          <div style="font-size:.8rem; font-weight:600; line-height:1.1;">Ayesha Khan</div>
+          <div style="font-size:.68rem; color:var(--text-muted);">Warehouse Admin</div>
+        </div>
+        <i class="bi bi-chevron-down" style="font-size:.7rem; color:var(--text-muted);"></i>
+      </a>
+    </div>
+  </header>
+    <div class="page-wrap">
+      <div class="breadcrumb-row"><a href="dashboard.html">Home</a> <i class="bi bi-chevron-right mx-1" style="font-size:.6rem;"></i> <span class="current">Suppliers</span></div>
+
+      <div class="page-head">
+        <div><h1>Suppliers</h1><p class="form-hint mb-0">42 registered suppliers.</p></div>
+        <button class="btn btn-amber" data-bs-toggle="modal" data-bs-target="#supplierModal"><i class="bi bi-plus-lg me-1"></i> Add Supplier</button>
+      </div>
+
+      <div class="card-surface p-3 mb-3">
+        <div class="search-box" style="max-width:340px;">
+          <i class="bi bi-search"></i>
+          <input type="text" class="form-control" data-search-input="suppliersTable" placeholder="Search suppliers...">
+        </div>
+      </div>
+
+      <div class="table-card">
+        <div class="table-responsive">
+          <table class="table" id="suppliersTable">
+            <thead><tr><th></th><th>Supplier</th><th>Contact Person</th><th>Email</th><th>Phone</th><th>Status</th><th class="text-end">Actions</th></tr></thead>
+            <tbody>
+                <tr>
+                  <td class="ps-0"><span class="thumb-sm">TT</span></td>
+                  <td><div class="fw-semibold">TechSource Traders</div><div class="form-hint">Electronics</div></td>
+                  <td>Ali Raza</td>
+                  <td>ali@techsource.pk</td>
+                  <td>+92 300 1234567</td>
+                  <td><span class="status-pill ok">Active</span></td>
+                  <td class="text-end">
+                    <button class="btn btn-sm btn-outline-soft" data-bs-toggle="modal" data-bs-target="#supplierModal"><i class="bi bi-pencil"></i></button>
+                    <button class="btn btn-sm btn-outline-soft text-danger"><i class="bi bi-trash3"></i></button>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="ps-0"><span class="thumb-sm">HD</span></td>
+                  <td><div class="fw-semibold">HomeGoods Direct</div><div class="form-hint">Home & Kitchen</div></td>
+                  <td>Sara Malik</td>
+                  <td>sara@homegoods.pk</td>
+                  <td>+92 301 9876543</td>
+                  <td><span class="status-pill ok">Active</span></td>
+                  <td class="text-end">
+                    <button class="btn btn-sm btn-outline-soft" data-bs-toggle="modal" data-bs-target="#supplierModal"><i class="bi bi-pencil"></i></button>
+                    <button class="btn btn-sm btn-outline-soft text-danger"><i class="bi bi-trash3"></i></button>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="ps-0"><span class="thumb-sm">AH</span></td>
+                  <td><div class="fw-semibold">Apparel Hub Ltd.</div><div class="form-hint">Apparel</div></td>
+                  <td>Fahad Nasir</td>
+                  <td>fahad@apparelhub.pk</td>
+                  <td>+92 333 4567890</td>
+                  <td><span class="status-pill warn">On Hold</span></td>
+                  <td class="text-end">
+                    <button class="btn btn-sm btn-outline-soft" data-bs-toggle="modal" data-bs-target="#supplierModal"><i class="bi bi-pencil"></i></button>
+                    <button class="btn btn-sm btn-outline-soft text-danger"><i class="bi bi-trash3"></i></button>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="ps-0"><span class="thumb-sm">S</span></td>
+                  <td><div class="fw-semibold">StationeryWorks</div><div class="form-hint">Books & Stationery</div></td>
+                  <td>Zara Baig</td>
+                  <td>zara@stationeryworks.pk</td>
+                  <td>+92 321 7654321</td>
+                  <td><span class="status-pill ok">Active</span></td>
+                  <td class="text-end">
+                    <button class="btn btn-sm btn-outline-soft" data-bs-toggle="modal" data-bs-target="#supplierModal"><i class="bi bi-pencil"></i></button>
+                    <button class="btn btn-sm btn-outline-soft text-danger"><i class="bi bi-trash3"></i></button>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="ps-0"><span class="thumb-sm">GB</span></td>
+                  <td><div class="fw-semibold">Glow Beauty Supplies</div><div class="form-hint">Health & Beauty</div></td>
+                  <td>Omar Farooq</td>
+                  <td>omar@glowbeauty.pk</td>
+                  <td>+92 345 1122334</td>
+                  <td><span class="status-pill danger">Inactive</span></td>
+                  <td class="text-end">
+                    <button class="btn btn-sm btn-outline-soft" data-bs-toggle="modal" data-bs-target="#supplierModal"><i class="bi bi-pencil"></i></button>
+                    <button class="btn btn-sm btn-outline-soft text-danger"><i class="bi bi-trash3"></i></button>
+                  </td>
+                </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="modal fade" id="supplierModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content" style="border-radius:14px;border:none;">
+            <div class="modal-header" style="border-color:var(--border);">
+              <h5 class="modal-title">Add Supplier</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <form class="needs-validation" novalidate>
+              <div class="modal-body">
+                <div class="row g-3">
+                  <div class="col-12"><label class="form-label">Company Name</label><input type="text" class="form-control" placeholder="e.g. TechSource Traders" required><div class="invalid-feedback">Required.</div></div>
+                  <div class="col-6"><label class="form-label">Contact Person</label><input type="text" class="form-control" placeholder="Full name" required><div class="invalid-feedback">Required.</div></div>
+                  <div class="col-6"><label class="form-label">Category</label><select class="form-select"><option>Electronics</option><option>Home &amp; Kitchen</option><option>Apparel</option></select></div>
+                  <div class="col-6"><label class="form-label">Email</label><input type="email" class="form-control" placeholder="name@company.com" required><div class="invalid-feedback">Enter a valid email.</div></div>
+                  <div class="col-6"><label class="form-label">Phone</label><input type="tel" class="form-control" placeholder="+92 3XX XXXXXXX" required><div class="invalid-feedback">Required.</div></div>
+                </div>
+              </div>
+              <div class="modal-footer" style="border-color:var(--border);">
+                <button type="button" class="btn btn-outline-soft" data-bs-dismiss="modal">Cancel</button>
+                <button type="submit" class="btn btn-amber">Save Supplier</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/script.js"></script>
+</body>
+</html>

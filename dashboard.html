@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard | Warehouse Manager</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="sidebar-brand">
+      <div class="mark">W</div>
+      <div>
+        <div class="name">Warehouse Mgr</div>
+        <div class="sub">Amazon Fulfilment Suite</div>
+      </div>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section-label">Overview</div>
+        <a href="dashboard.html" class="nav-link"><i class="bi bi-grid-1x2"></i><span>Dashboard</span></a>
+      <div class="nav-section-label">Inventory</div>
+        <a href="products.html" class="nav-link"><i class="bi bi-box-seam"></i><span>Products</span></a>
+        <a href="categories.html" class="nav-link"><i class="bi bi-tags"></i><span>Categories</span></a>
+        <a href="suppliers.html" class="nav-link"><i class="bi bi-truck"></i><span>Suppliers</span></a>
+      <div class="nav-section-label">Operations</div>
+        <a href="stock-in.html" class="nav-link"><i class="bi bi-box-arrow-in-down"></i><span>Stock In</span></a>
+        <a href="stock-out.html" class="nav-link"><i class="bi bi-box-arrow-up"></i><span>Stock Out</span></a>
+        <a href="orders.html" class="nav-link"><i class="bi bi-receipt"></i><span>Orders</span></a>
+      <div class="nav-section-label">Reports</div>
+        <a href="reports-profit-loss.html" class="nav-link"><i class="bi bi-graph-up-arrow"></i><span>Profit &amp; Loss</span></a>
+        <a href="reports-wastage.html" class="nav-link"><i class="bi bi-recycle"></i><span>Wastage Report</span></a>
+      <div class="nav-section-label">Account</div>
+        <a href="profile.html" class="nav-link"><i class="bi bi-person-circle"></i><span>User Profile</span></a>
+        <a href="settings.html" class="nav-link"><i class="bi bi-gear"></i><span>Settings</span></a>
+    </nav>
+    <div class="sidebar-foot">
+      <i class="bi bi-shield-check"></i> v1.0 &middot; Frontend Demo
+    </div>
+  </aside>
+  <div class="sidebar-backdrop"></div>
+  <div class="main-col">
+  <header class="topbar">
+    <button class="icon-btn sidebar-toggle" type="button" aria-label="Open menu"><i class="bi bi-list"></i></button>
+    <div class="search-box">
+      <i class="bi bi-search"></i>
+      <input type="text" class="form-control" placeholder="Search products, orders, suppliers...">
+    </div>
+    <div class="ms-auto d-flex align-items-center gap-2">
+      <button class="icon-btn" type="button" aria-label="Notifications"><i class="bi bi-bell"></i><span class="dot"></span></button>
+      <button class="icon-btn" type="button" aria-label="Help"><i class="bi bi-question-circle"></i></button>
+      <a href="profile.html" class="user-chip">
+        <div class="avatar">AK</div>
+        <div class="d-none d-sm-block">
+          <div style="font-size:.8rem; font-weight:600; line-height:1.1;">Ayesha Khan</div>
+          <div style="font-size:.68rem; color:var(--text-muted);">Warehouse Admin</div>
+        </div>
+        <i class="bi bi-chevron-down" style="font-size:.7rem; color:var(--text-muted);"></i>
+      </a>
+    </div>
+  </header>
+    <div class="page-wrap">
+      <div class="breadcrumb-row"><a href="dashboard.html">Home</a> <i class="bi bi-chevron-right mx-1" style="font-size:.6rem;"></i> <span class="current">Dashboard</span></div>
+
+      <div class="page-head">
+        <div>
+          <h1>Dashboard</h1>
+          <p class="form-hint mb-0">Welcome back, Ayesha. Here's what's happening in your warehouse today.</p>
+        </div>
+        <div class="d-flex gap-2">
+          <button class="btn btn-outline-soft"><i class="bi bi-download me-1"></i> Export</button>
+          <a href="add-product.html" class="btn btn-amber"><i class="bi bi-plus-lg me-1"></i> Add Product</a>
+        </div>
+      </div>
+
+      <div class="row g-3 mb-2">
+      <div class="col-6 col-lg-4 col-xl-3">
+        <div class="stat-card">
+          <div class="stat-icon bg-amber-soft"><i class="bi bi-box-seam"></i></div>
+          <div class="stat-label">Total Products</div>
+          <div class="stat-value">3,428</div>
+          <div class="stat-delta up"><i class="bi bi-arrow-up-right"></i> 4.2% this month</div>
+        </div>
+      </div>
+      <div class="col-6 col-lg-4 col-xl-3">
+        <div class="stat-card">
+          <div class="stat-icon bg-blue-soft"><i class="bi bi-receipt"></i></div>
+          <div class="stat-label">Total Orders</div>
+          <div class="stat-value">1,209</div>
+          <div class="stat-delta up"><i class="bi bi-arrow-up-right"></i> 8.1% this month</div>
+        </div>
+      </div>
+      <div class="col-6 col-lg-4 col-xl-3">
+        <div class="stat-card">
+          <div class="stat-icon bg-red-soft"><i class="bi bi-hourglass-split"></i></div>
+          <div class="stat-label">Pending Orders</div>
+          <div class="stat-value">64</div>
+          <div class="stat-delta down"><i class="bi bi-arrow-down-right"></i> 3 need review</div>
+        </div>
+      </div>
+      <div class="col-6 col-lg-4 col-xl-3">
+        <div class="stat-card">
+          <div class="stat-icon bg-teal-soft"><i class="bi bi-boxes"></i></div>
+          <div class="stat-label">Total Stock (units)</div>
+          <div class="stat-value">58,940</div>
+          <div class="stat-delta up"><i class="bi bi-arrow-up-right"></i> 1.6% this month</div>
+        </div>
+      </div>
+      <div class="col-6 col-lg-4 col-xl-3">
+        <div class="stat-card">
+          <div class="stat-icon bg-green-soft"><i class="bi bi-cash-stack"></i></div>
+          <div class="stat-label">Revenue</div>
+          <div class="stat-value">PKR 4.82M</div>
+          <div class="stat-delta up"><i class="bi bi-arrow-up-right"></i> 6.4% this month</div>
+        </div>
+      </div>
+      <div class="col-6 col-lg-4 col-xl-3">
+        <div class="stat-card">
+          <div class="stat-icon bg-green-soft"><i class="bi bi-graph-up-arrow"></i></div>
+          <div class="stat-label">Profit</div>
+          <div class="stat-value">PKR 1.15M</div>
+          <div class="stat-delta up"><i class="bi bi-arrow-up-right"></i> 5.0% this month</div>
+        </div>
+      </div>
+      <div class="col-6 col-lg-4 col-xl-3">
+        <div class="stat-card">
+          <div class="stat-icon bg-red-soft"><i class="bi bi-graph-down-arrow"></i></div>
+          <div class="stat-label">Loss</div>
+          <div class="stat-value">PKR 94,200</div>
+          <div class="stat-delta down"><i class="bi bi-arrow-down-right"></i> 1.1% this month</div>
+        </div>
+      </div>
+      <div class="col-6 col-lg-4 col-xl-3">
+        <div class="stat-card">
+          <div class="stat-icon bg-amber-soft"><i class="bi bi-recycle"></i></div>
+          <div class="stat-label">Wastage</div>
+          <div class="stat-value">212 units</div>
+          <div class="stat-delta down"><i class="bi bi-arrow-down-right"></i> 0.8% this month</div>
+        </div>
+      </div>
+      </div>
+
+      <div class="row g-3 mt-1">
+        <div class="col-12 col-xl-4">
+          <div class="card-surface p-3 h-100" style="border-left:3px solid var(--red);">
+            <div class="d-flex align-items-center justify-content-between mb-2">
+              <h6 class="mb-0"><i class="bi bi-exclamation-triangle text-danger me-1"></i> Low Stock Alert</h6>
+              <span class="status-pill danger">9 items</span>
+            </div>
+            <div class="table-responsive">
+              <table class="table mb-0">
+                <tbody>
+                  <tr><td class="ps-0"><span class="thumb-sm"><i class="bi bi-cup-straw"></i></span></td><td>Steel Water Bottle 1L</td><td class="text-end text-danger fw-semibold pe-0">6 left</td></tr>
+                  <tr><td class="ps-0"><span class="thumb-sm"><i class="bi bi-headphones"></i></span></td><td>Wireless Earbuds Pro</td><td class="text-end text-danger fw-semibold pe-0">4 left</td></tr>
+                  <tr><td class="ps-0"><span class="thumb-sm"><i class="bi bi-lightbulb"></i></span></td><td>LED Desk Lamp</td><td class="text-end text-danger fw-semibold pe-0">11 left</td></tr>
+                  <tr><td class="ps-0"><span class="thumb-sm"><i class="bi bi-bag"></i></span></td><td>Canvas Tote Bag</td><td class="text-end text-danger fw-semibold pe-0">8 left</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <a href="products.html" class="form-hint">View all low stock items <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="col-12 col-xl-4">
+          <div class="card-surface p-3 h-100">
+            <h6 class="mb-3">Orders This Week</h6>
+            <div class="chart-bars px-1">
+              <div class="bar" style="height:55%"><span>Mon</span></div>
+              <div class="bar" style="height:72%"><span>Tue</span></div>
+              <div class="bar" style="height:40%"><span>Wed</span></div>
+              <div class="bar" style="height:88%"><span>Thu</span></div>
+              <div class="bar" style="height:63%"><span>Fri</span></div>
+              <div class="bar" style="height:95%"><span>Sat</span></div>
+              <div class="bar" style="height:34%"><span>Sun</span></div>
+            </div>
+            <div class="mt-4 pt-2 d-flex justify-content-between form-hint">
+              <span><span class="legend-dot" style="background:var(--amber);"></span>Orders placed</span>
+              <span class="fw-semibold text-dark">447 total</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-xl-4">
+          <div class="card-surface p-3 h-100">
+            <h6 class="mb-3">Stock by Category</h6>
+            <div class="donut-wrap" style="background:conic-gradient(var(--amber) 0% 35%, var(--blue) 35% 60%, var(--teal) 60% 80%, #E4E8EC 80% 100%); border-radius:50%;">
+              <div class="donut-center" style="background:var(--card); inset:22px; border-radius:50%;">
+                <div class="val">58.9K</div>
+                <div class="lbl">units</div>
+              </div>
+            </div>
+            <div class="d-flex flex-column gap-2 mt-3 form-hint">
+              <div class="d-flex justify-content-between"><span><span class="legend-dot" style="background:var(--amber);"></span>Electronics</span><span>35%</span></div>
+              <div class="d-flex justify-content-between"><span><span class="legend-dot" style="background:var(--blue);"></span>Home &amp; Kitchen</span><span>25%</span></div>
+              <div class="d-flex justify-content-between"><span><span class="legend-dot" style="background:var(--teal);"></span>Apparel</span><span>20%</span></div>
+              <div class="d-flex justify-content-between"><span><span class="legend-dot" style="background:#E4E8EC;"></span>Other</span><span>20%</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="table-card mt-3">
+        <div class="d-flex align-items-center justify-content-between p-3 border-bottom" style="border-color:var(--border);">
+          <h6 class="mb-0">Recent Orders</h6>
+          <a href="orders.html" class="form-hint">View all <i class="bi bi-arrow-right"></i></a>
+        </div>
+        <div class="table-responsive">
+          <table class="table">
+            <thead><tr><th>Order ID</th><th>Customer</th><th>Items</th><th>Total</th><th>Status</th><th>Date</th></tr></thead>
+            <tbody>
+              <tr><td class="fw-semibold">#AWH-10482</td><td>Bilal Ahmed</td><td>3</td><td>PKR 8,450</td><td><span class="status-pill ok">Delivered</span></td><td>27 Jul 2026</td></tr>
+              <tr><td class="fw-semibold">#AWH-10481</td><td>Sana Tariq</td><td>1</td><td>PKR 2,100</td><td><span class="status-pill warn">Processing</span></td><td>27 Jul 2026</td></tr>
+              <tr><td class="fw-semibold">#AWH-10480</td><td>Hamza Sheikh</td><td>5</td><td>PKR 15,600</td><td><span class="status-pill info">Shipped</span></td><td>26 Jul 2026</td></tr>
+              <tr><td class="fw-semibold">#AWH-10479</td><td>Mahnoor Iqbal</td><td>2</td><td>PKR 4,300</td><td><span class="status-pill danger">Cancelled</span></td><td>26 Jul 2026</td></tr>
+              <tr><td class="fw-semibold">#AWH-10478</td><td>Usman Raza</td><td>4</td><td>PKR 11,980</td><td><span class="status-pill ok">Delivered</span></td><td>25 Jul 2026</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/script.js"></script>
+</body>
+</html>
